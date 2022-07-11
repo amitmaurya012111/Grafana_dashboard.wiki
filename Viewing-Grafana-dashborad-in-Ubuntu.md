@@ -16,6 +16,8 @@
 
    *     sudo systemctl status grafana-server 
 
+   *     sudo systemctl enable grafana-server.service
+
 3) Open your web browser and go to http://localhost:3000/. The default HTTP port that Grafana listens to is 3000.
 
 4) On the signin page, enter admin for username and password.
