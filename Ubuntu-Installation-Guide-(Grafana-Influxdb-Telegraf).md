@@ -106,7 +106,6 @@ Telegraf is a plugin-driver server agent basically made up of four distinct plug
 
 Open telegraf.conf in vi editor and do the changes in plugins as required. A telegraf.conf text file is already attached below with most of the plugins in working state. 
 
-
 Restart and check status of telegraf after modifications of telegraf.conf file by typing below commands; 
 
     systemctl restart telegraf 
@@ -149,7 +148,7 @@ We can access Grafana web interface, https://server-ip-or-hostname:3000/. On the
 
 ### 7. Create Grafana Telegraf Dashboard
 
-1)In grafana import dahborad by clicking on import and upload json file provided in folder. 
+In grafana import dahborad by clicking on import and upload json file.
 
 ![Screenshot (173)](https://user-images.githubusercontent.com/89235386/179455720-02607c9b-19ea-49cd-96ad-206238c87c8b.png)
 
