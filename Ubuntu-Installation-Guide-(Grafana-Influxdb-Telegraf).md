@@ -104,7 +104,10 @@ Telegraf is a plugin-driver server agent basically made up of four distinct plug
 
 /etc/telegraf/telegraf.conf   is the default path for Telegraf configuration file. 
 
-Open telegraf.conf in vi editor and do the changes in plugins as required. A telegraf.conf text file is already attached below with most of the plugins in working state. 
+Open telegraf.conf in vi editor and do the changes in plugins as required. Link for telegraf.conf text file is already attached below with most of the plugins in working state. 
+[Telegraf.conf](https://github.com/amitmaurya012111/Grafana_dashboard/wiki/Telegraf-configuration-file-(Ubuntu))
+
+For further configuration of telegraf.config file go to [Telegraf administration configuration](https://docs.influxdata.com/telegraf/v1.10/administration/configuration/)
 
 Restart and check status of telegraf after modifications of telegraf.conf file by typing below commands; 
 
