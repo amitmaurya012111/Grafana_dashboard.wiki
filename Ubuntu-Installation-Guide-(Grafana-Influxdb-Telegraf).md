@@ -123,11 +123,11 @@ We can access Grafana web interface, https://server-ip-or-hostname:3000/. On the
 
 1) In grafana go to setting->Data Source->Add data source. 
 
-![Screenshot (99)](https://user-images.githubusercontent.com/89235386/179452638-4b3c0620-68cb-4c02-b582-5f38a14b4a41.png)
+<img width="451" alt="Screenshot (99)" src="https://user-images.githubusercontent.com/89235386/179452638-4b3c0620-68cb-4c02-b582-5f38a14b4a41.png">
 
 2) Choose InfluxDB as datasource 
 
-![Screenshot (100)](https://user-images.githubusercontent.com/89235386/179452760-7e6d9833-23c2-49cd-b820-6e2bf2622bb1.png)
+<img width="451" alt="Screenshot (100)" src="https://user-images.githubusercontent.com/89235386/179452760-7e6d9833-23c2-49cd-b820-6e2bf2622bb1.png">
 
 3) In setting page set the following data as 
 
@@ -137,7 +137,7 @@ We can access Grafana web interface, https://server-ip-or-hostname:3000/. On the
 
     URL = https://localhost:8086/
 
-![Screenshot (178)](https://user-images.githubusercontent.com/89235386/179453771-c43bcfad-dedb-4720-b55d-cf4bcc77c5a2.png)
+<img width="451" alt="Screenshot (178)" src="https://user-images.githubusercontent.com/89235386/179453771-c43bcfad-dedb-4720-b55d-cf4bcc77c5a2.png">
 
    Database = telegraf 
 
@@ -145,7 +145,8 @@ We can access Grafana web interface, https://server-ip-or-hostname:3000/. On the
 
    Password= myP@SSword 
 
-![Screenshot (177)](https://user-images.githubusercontent.com/89235386/179454260-9b157157-5b84-45da-ae4e-4da55eba196d.png)
+<img width="451" alt="Screenshot (177)" src="https://user-images.githubusercontent.com/89235386/179454260-9b157157-5b84-45da-ae4e-4da55eba196d.png">
+
 
 4) Click save and test. 
 
@@ -153,7 +154,7 @@ We can access Grafana web interface, https://server-ip-or-hostname:3000/. On the
 
 In grafana import dahborad by clicking on import and upload json file.
 
-![Screenshot (173)](https://user-images.githubusercontent.com/89235386/179455720-02607c9b-19ea-49cd-96ad-206238c87c8b.png)
+<img width="451" alt="Screenshot (173)" src="https://user-images.githubusercontent.com/89235386/179455720-02607c9b-19ea-49cd-96ad-206238c87c8b.png">
 
 
 
