@@ -145,7 +145,7 @@ We can access Grafana web interface, https://server-ip-or-hostname:3000/. On the
 
    Password= myP@SSword 
 
-![Screenshot (177)](https://user-images.githubusercontent.com/89235386/179454260-9b157157-5b84-45da-ae4e-4da55eba196d.png)
+![Screenshot (177)](https://user-images.githubusercontent.com/89235386/179454260-9b157157-5b84-45da-ae4e-4da55eba196d.png = 100x100)
 
 4) Click save and test. 
 
