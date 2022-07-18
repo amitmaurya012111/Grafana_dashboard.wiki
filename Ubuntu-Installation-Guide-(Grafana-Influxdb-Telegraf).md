@@ -3,11 +3,11 @@
 
 TIG stack is a group of powerful open-source monitoring tools, Telegraf, InfluxDB and Grafana where: 
 
-* Telegraf is an open-source server agent for collecting and sending matrics and events from databases, systems, and IoT sensors. 
+* [Telegraf](https://www.influxdata.com/time-series-platform/telegraf/) is an open-source server agent for collecting and sending matrics and events from databases, systems, and IoT sensors. 
 
-* InfluxDB is an open-source time series database and provides datastore for metrics, events, and real-time analytics. 
+* [InfluxDB](https://www.influxdata.com/) is an open-source time series database and provides datastore for metrics, events, and real-time analytics. 
 
-* Grafana is a data visualisation and monitoring tool and supports time series datastores such as Graphite, InfluxDB, Prometheus, Elasticsearch. 
+* [Grafana](https://grafana.com/docs/) is a data visualisation and monitoring tool and supports time series datastores such as Graphite, InfluxDB, Prometheus, Elasticsearch. 
 
 TIG stack can be used for monitoring system metrics such as memory, disk, logged in users, system load, swap usage, system uptime, system processes. 
 
